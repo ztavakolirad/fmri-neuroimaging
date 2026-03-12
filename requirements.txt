@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+plotly
+shap
+openpyxl
+networkx
+torch
+prophet
+nilearn
+nibabel
+moviepy
